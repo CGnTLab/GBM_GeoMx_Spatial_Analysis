@@ -35,8 +35,8 @@ annotation:
 #           one group only; fixed = the block is a fixed effect, used when each core has ROIs in both groups
 comparisons:
   C1: {label: "rGBM vs pGBM, all ROIs", variable: Condition, reference: Primary, test: Recurrent, subset: {}, block: duplicate_correlation}
-  C2: {label: "GLUT1- vs GLUT1+ in pGBM", variable: Niche, reference: Glut+, test: panCK+, subset: {Condition: Primary}, block: fixed}
-  C3: {label: "GLUT1- vs GLUT1+ in rGBM", variable: Niche, reference: Glut+, test: panCK+, subset: {Condition: Recurrent}, block: fixed}
+  C2: {label: "GLUT1+ vs GLUT1- in pGBM", variable: Niche, reference: panCK+, test: Glut+, subset: {Condition: Primary}, block: fixed}
+  C3: {label: "GLUT1+ vs GLUT1- in rGBM", variable: Niche, reference: panCK+, test: Glut+, subset: {Condition: Recurrent}, block: fixed}
 
 # Segment, probe and gene QC (GeomxTools), then Q3 normalization
 qc:

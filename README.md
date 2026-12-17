@@ -5,13 +5,14 @@
 [![Platform](https://img.shields.io/badge/platform-GeoMx%20DSP%20WTA-0A7E8C)](https://nanostring.com/products/geomx-digital-spatial-profiler/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**Authors:** Samiksha Kukal<sup>1</sup>, Bhanu Teja Korra<sup>2</sup>, Himanshu Shekhar<sup>1</sup>, Upasana Ray<sup>1</sup>, Tarushi Goyal<sup>1</sup>, Masood Nadeem<sup>1</sup>, Anjali Bhat<sup>1</sup>, Manju Moorthy<sup>3</sup>, Gopalakrishna Ramaswamy<sup>3</sup>, Rahul Kumar<sup>2</sup>, Manoj Phalak<sup>4</sup>, Saran Kumar<sup>1,\*</sup>
+**Authors:** Samiksha Kukal<sup>1</sup>, Bhanu Teja Korra<sup>2</sup>, Upasana Ray<sup>1</sup>, Himanshu Shekhar<sup>1</sup>, Tarushi Goyal<sup>1</sup>, Masood Nadeem<sup>1</sup>, Anjali Bhat<sup>1</sup>, Manju Moorthy<sup>3</sup>, Gopalakrishna Ramaswamy<sup>3</sup>, Subashani Singh<sup>2</sup>, Kshitij Agarwal<sup>4</sup>, Rahul Kumar<sup>2</sup>, Manoj Phalak<sup>4</sup>, Saran Kumar<sup>1,5,\*</sup>
 
-<sup>1</sup> Vascular Biology and Cancer Laboratory, Kusuma School of Biological Sciences, IIT Delhi, New Delhi, India<br>
-<sup>2</sup> Department of Biotechnology, IIT Hyderabad, Telangana, India<br>
-<sup>3</sup> Theracues Innovations Pvt Ltd, Bengaluru, Karnataka, India<br>
-<sup>4</sup> Department of Neurosurgery, All India Institute of Medical Sciences, New Delhi, India<br>
-<sup>\*</sup> Corresponding author
+<sup>1</sup> Vascular Biology and Cancer Laboratory, Kusuma School of Biological Sciences, Indian Institute of Technology Delhi, Hauz Khas, New Delhi 110016, India<br>
+<sup>2</sup> Department of Biotechnology, Indian Institute of Technology Hyderabad, Kandi, Sangareddy, Telangana 502284, India<br>
+<sup>3</sup> Theracues Innovations Pvt Ltd, B Block, No. 1436, 2nd Floor, Sahakar Nagar, Bengaluru, Karnataka 560092, India<br>
+<sup>4</sup> Department of Neurosurgery, All India Institute of Medical Sciences, Ansari Nagar, New Delhi 110029, India<br>
+<sup>5</sup> Lead contact<br>
+<sup>\*</sup> Correspondence: ksaran@iitd.ac.in
 
 We profiled patient-matched primary and recurrent glioblastoma (GBM) from Indian patients with GeoMx whole-transcriptome digital spatial profiling, sampling tumour regions split by GLUT1 staining.
 Primary tumours were dominated by neural progenitor-like, proliferative and oxidative programs with stronger cytotoxic lymphocyte signatures.
@@ -84,8 +85,8 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 | Question | ROIs used | Test (n) | Reference (n) |
 |---|---|---|---|
 | Recurrent vs primary | all 23 | rGBM (12) | pGBM (11) |
-| GLUT1− vs GLUT1+ niche in primary tumours | 11 pGBM | GLUT1− (5) | GLUT1+ (6) |
-| GLUT1− vs GLUT1+ niche in recurrent tumours | 12 rGBM | GLUT1− (6) | GLUT1+ (6) |
+| GLUT1+ vs GLUT1− niche in primary tumours | 11 pGBM | GLUT1+ (6) | GLUT1− (5) |
+| GLUT1+ vs GLUT1− niche in recurrent tumours | 12 rGBM | GLUT1+ (6) | GLUT1− (6) |
 
 ## Packages
 
