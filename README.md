@@ -19,7 +19,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper:** reference will be added on publication · **Data:** GEO accession will be added on publication
+**Paper:** reference will be added on publication · **Data:** available from the lead contact on request
 
 ---
 

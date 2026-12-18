@@ -1,6 +1,6 @@
 # Data
 
-Patient data are not in this repository. The GeoMx DCC files, the probe kit file and the ROI annotation will be available from GEO (accession in the paper).
+Patient data are not in this repository. The GeoMx DCC files and the ROI annotation are available from the lead contact (Saran Kumar, ksaran@iitd.ac.in) upon reasonable request, subject to institutional ethics approval.
 
 ## Input files
 
