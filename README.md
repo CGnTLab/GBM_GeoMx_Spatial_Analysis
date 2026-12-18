@@ -19,7 +19,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper:** reference will be added on publication · **Data:** available from the lead contact on request
+**Paper:** reference will be added on publication · **Data:** ROI expression data and processed results in [`processed_data/`](processed_data/) (password protected; password from the lead contact on request)
 
 ---
 
@@ -61,6 +61,7 @@ flowchart LR
 ├── R/                     shared functions (QC, differential expression, deconvolution, ligand-receptor)
 ├── analysis/              analysis steps 01-08, run in order
 ├── resources/             BulkSignalR reference files (used offline)
+├── processed_data/        ROI expression data and processed results, password protected
 ├── environment/           package installation script and the versions we used
 └── docs/data.md           input files and the tables each step writes
 ```
