@@ -1,0 +1,74 @@
+{
+  "title": "Analysis code: spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Kukal, Samiksha",
+      "affiliation": "Indian Institute of Technology Delhi"
+    },
+    {
+      "name": "Korra, Bhanu Teja",
+      "affiliation": "Indian Institute of Technology Hyderabad"
+    },
+    {
+      "name": "Ray, Upasana",
+      "affiliation": "Indian Institute of Technology Delhi"
+    },
+    {
+      "name": "Shekhar, Himanshu",
+      "affiliation": "Indian Institute of Technology Delhi"
+    },
+    {
+      "name": "Goyal, Tarushi",
+      "affiliation": "Indian Institute of Technology Delhi"
+    },
+    {
+      "name": "Nadeem, Masood",
+      "affiliation": "Indian Institute of Technology Delhi"
+    },
+    {
+      "name": "Bhat, Anjali",
+      "affiliation": "Indian Institute of Technology Delhi"
+    },
+    {
+      "name": "Moorthy, Manju",
+      "affiliation": "Theracues Innovations Pvt Ltd"
+    },
+    {
+      "name": "Ramaswamy, Gopalakrishna",
+      "affiliation": "Theracues Innovations Pvt Ltd"
+    },
+    {
+      "name": "Singh, Subashani",
+      "affiliation": "Indian Institute of Technology Hyderabad"
+    },
+    {
+      "name": "Agarwal, Kshitij",
+      "affiliation": "All India Institute of Medical Sciences, New Delhi"
+    },
+    {
+      "name": "Kumar, Rahul",
+      "affiliation": "Indian Institute of Technology Hyderabad"
+    },
+    {
+      "name": "Phalak, Manoj",
+      "affiliation": "All India Institute of Medical Sciences, New Delhi"
+    },
+    {
+      "name": "Kumar, Saran",
+      "affiliation": "Indian Institute of Technology Delhi"
+    }
+  ],
+  "description": "R code for the GeoMx DSP analysis of patient-matched primary and recurrent glioblastoma: QC and normalisation, limma-voom differential expression, GSEA, cell-type deconvolution, PROGENy pathway scores and BulkSignalR ligand-receptor inference. Patient data are not included; they are available from the lead contact (Saran Kumar, ksaran@iitd.ac.in) on reasonable request.",
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "glioblastoma",
+    "recurrence",
+    "spatial transcriptomics",
+    "GeoMx DSP",
+    "GLUT1",
+    "hypoxia",
+    "tumour microenvironment"
+  ]
+}
