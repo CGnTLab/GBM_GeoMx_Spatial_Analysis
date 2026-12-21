@@ -1,6 +1,6 @@
 # Data
 
-Raw patient data are not in this repository. The GeoMx DCC files and the ROI annotation are available from the lead contact (Saran Kumar, ksaran@iitd.ac.in) upon reasonable request, subject to institutional ethics approval. The ROI expression matrices and the results listed under [Results](#results) are in `processed_data/GBM_GeoMx_data.7z`, encrypted; the lead contact shares the password on the same terms.
+Raw patient data are not in this repository. The GeoMx DCC files and the ROI annotation are available from the lead contact (Saran Kumar, ksaran@iitd.ac.in) upon reasonable request, subject to institutional ethics approval. The results listed under [Results](#results) are in `processed_data/GBM_GeoMx_processed_results.7z`, encrypted; the lead contact shares the password on the same terms.
 
 ## Input files
 

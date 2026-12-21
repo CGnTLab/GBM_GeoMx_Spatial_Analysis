@@ -20,7 +20,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper:** reference will be added on publication · **Data:** 🔒 locked, available on request (see [Data access](#data-access))
+**Paper:** reference will be added on publication · **Data:** 🔒 processed results locked, available on request (see [Data access](#data-access))
 
 ---
 
@@ -63,7 +63,7 @@ flowchart LR
 ├── R/                     shared functions (QC, differential expression, deconvolution, ligand-receptor)
 ├── analysis/              analysis steps 01-08, run in order
 ├── resources/             BulkSignalR reference files (used offline)
-├── processed_data/        ROI expression data and processed results, password protected
+├── processed_data/        processed results, password protected
 ├── environment/           package installation script and the versions we used
 └── docs/data.md           input files and the tables each step writes
 ```
@@ -93,12 +93,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 ## Data access
 
-🔒 **The data are locked.** All study data are in one password-protected file, [`processed_data/GBM_GeoMx_data.7z`](processed_data/) (AES-256). The [data page](processed_data/README.md) lists every file in it, with its rows, columns and contents.
-
-| Folder | Contents |
-|---|---|
-| `roi_expression_data/` | Gene expression per ROI: raw counts (18,677 genes x 24 ROIs), Q3-normalised and log2 Q3-normalised expression (10,236 genes x 23 ROIs), and the ROI annotation |
-| `processed_results/` | Outputs of steps 01-08 for C1-C3: QC-filtered counts, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs |
+🔒 **The data are locked.** The processed results are in one password-protected file, [`processed_data/GBM_GeoMx_processed_results.7z`](processed_data/) (AES-256). It holds the outputs of steps 01-08 for C1-C3: QC-filtered counts and normalised expression, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs. The [data page](processed_data/README.md) lists every file in it, with its rows, columns and contents.
 
 **How to get access.** We are happy to share the data for academic research. Please email the lead contact, Saran Kumar (ksaran@iitd.ac.in), with your name, institution, a short note on how you plan to use the data and the files you need. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 

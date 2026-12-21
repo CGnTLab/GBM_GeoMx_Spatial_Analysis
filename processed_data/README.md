@@ -1,10 +1,9 @@
-# Data 🔒
+# Processed data 🔒
 
-All study data are in one locked file, [`GBM_GeoMx_data.7z`](GBM_GeoMx_data.7z) (7.6 MB, 46 data files, 7z with AES-256 encryption). The file names and values cannot be read without the password. This page describes every file in the archive so that you can see what is available before you request access.
+The processed results are in one locked file, [`GBM_GeoMx_processed_results.7z`](GBM_GeoMx_processed_results.7z) (2.9 MB, 42 data files, 7z with AES-256 encryption). The file names and values cannot be read without the password. This page describes every file in the archive so that you can see what is available before you request access.
 
 - [How to request access](#how-to-request-access)
 - [Samples](#samples)
-- [ROI expression data](#roi-expression-data)
 - [Processed results](#processed-results)
 
 ## How to request access
@@ -15,9 +14,9 @@ We are happy to share the data for academic research.
 2. In the email, please give your name, position and institution, a short description of how you plan to use the data, and the files or folders you need (or "all").
 3. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. We may ask for a copy of your ethics approval.
 4. Once the request is approved, we will send you the password by email.
-5. Open the archive with `7z x GBM_GeoMx_data.7z` (7-Zip on Windows, `p7zip` on Linux and macOS) and enter the password.
+5. Open the archive with `7z x GBM_GeoMx_processed_results.7z` (7-Zip on Windows, `p7zip` on Linux and macOS) and enter the password.
 
-When you use the data, please do not share them or the password with others, and please cite the paper (reference to be added on publication). The raw GeoMx DCC files are not in the archive and can also be requested from the lead contact.
+When you use the data, please do not share them or the password with others, and please cite the paper (reference to be added on publication). The raw GeoMx data (DCC files and ROI expression matrices) are not in the archive and can also be requested from the lead contact.
 
 ## Samples
 
@@ -34,20 +33,9 @@ GeoMx DSP Human Whole Transcriptome Atlas, 24 ROIs from two patients (Pt1, Pt2),
 
 Sample IDs are GeoMx ROI IDs (for example `DSP-1001660038140-A-C06`). The files contain no patient names or other identifiers.
 
-## ROI expression data
-
-Folder `roi_expression_data/`: gene expression per ROI from the GeoMx DSP data analysis. Genes are in rows and ROIs in columns.
-
-| File | Rows x columns | Contents |
-|---|---|---|
-| `raw_counts_all_ROIs.xlsx` | 18,677 genes x 24 ROIs | Raw counts for all ROIs, before QC |
-| `Q3_normalised.xlsx` | 10,236 genes x 23 ROIs | Q3-normalised expression for the ROIs that passed QC |
-| `log2_Q3_normalised.xlsx` | 10,236 genes x 23 ROIs | log2 of the Q3-normalised expression |
-| `roi_annotation.xlsx` | 24 ROIs | Sample_ID, Patient_ID (tissue core), Biological_Group (`One_Surg` = primary, `Two_Surg` = recurrent), Niche, ROI_Number |
-
 ## Processed results
 
-Folder `processed_results/`: the output of analysis steps 01-08 in this repository. Three comparisons are used. Fold changes and score differences are always test minus reference.
+The archive holds the output of analysis steps 01-08 in this repository, one folder per step. Three comparisons are used. Fold changes and score differences are always test minus reference.
 
 | ID | Question | Test (n) | Reference (n) |
 |---|---|---|---|
