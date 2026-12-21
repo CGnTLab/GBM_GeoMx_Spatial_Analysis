@@ -97,7 +97,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 **Paper DOI:** the link will be given after publication.
 
-🔒 **The data are not in this repository.** This repository holds the analysis code only, because the data come from patient tissue. The processed gene expression data (two matrices for the 23 ROIs that passed QC, 5,925 genes each: QC-filtered counts and log2 Q3-normalised expression) are shared on request. The [data page](processed_data/README.md) describes both files and the samples.
+🔒 **The data are not in this repository.** This repository holds the analysis code only, because the data come from patient tissue. The processed gene expression data (QC-filtered counts and log2 Q3-normalised expression for the 23 ROIs that passed QC) are shared on request. `processed_data/` holds only a dummy file, [`dummy_gene_expression.csv`](processed_data/dummy_gene_expression.csv), with no real values.
 
 **How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, the data access contact will send you the data. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 

@@ -23,7 +23,7 @@ Every step writes CSV tables to `results/` (or `GEOMX_RESULTS_DIR`); the count a
 
 | Folder | Files | Written by |
 |---|---|---|
-| `qc/` | `filtered_counts.xlsx` (5,925 genes x 23 ROIs), `log2_q3_expression.xlsx`, `samples.csv`, `negative_background.csv`, `segment_qc_flags.csv`, `gene_detection.csv`, `loq.csv` | step 1 |
+| `qc/` | `filtered_counts.xlsx` (genes x 23 ROIs), `log2_q3_expression.xlsx`, `samples.csv`, `negative_background.csv`, `segment_qc_flags.csv`, `gene_detection.csv`, `loq.csv` | step 1 |
 | `differential_expression/` | `<id>_DEG.csv`, `gsea/<id>_<collection>.csv`, `deg_summary.csv` | step 2 |
 | `deconvolution/` | `safetme_proportions.csv`, `safetme_granular_proportions.csv`, `single_cell_profile_matrix.csv`, `single_cell_proportions.csv`, `cibersort_lm22_fractions.csv`, `estimate_scores.csv`, and a `*_group_tests.csv` for each | steps 3-6 |
 | `progeny/` | `progeny_scores.csv`, `progeny_group_tests.csv` | step 7 |

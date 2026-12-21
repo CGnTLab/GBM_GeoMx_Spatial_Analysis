@@ -4,7 +4,7 @@
 
 **Paper DOI:** the link will be given after publication.
 
-**This folder is intentionally empty.** The data come from patient tissue, so they are not stored in this repository. This page describes the processed gene expression data so that you can see what is available before you request access.
+**The real data are not in this repository.** The data come from patient tissue, so this folder holds only a dummy file, [`dummy_gene_expression.csv`](dummy_gene_expression.csv), with placeholder gene and ROI names and no real values.
 
 - [How to request access](#how-to-request-access)
 - [Samples](#samples)
@@ -38,7 +38,8 @@ Columns are GeoMx ROI IDs (for example `DSP-1001660038140-A-C06`). The files con
 
 ## Files
 
-| File | Genes x ROIs | Contents |
-|---|---|---|
-| `filtered_counts.xlsx` | 5,925 x 23 | Gene counts after ROI and gene QC |
-| `log2_q3_expression.xlsx` | 5,925 x 23 | log2 Q3-normalised expression, used in the analysis |
+| File | Contents |
+|---|---|
+| `filtered_counts.xlsx` | Gene counts after ROI and gene QC (genes x 23 ROIs) |
+| `log2_q3_expression.xlsx` | log2 Q3-normalised expression, used in the analysis (genes x 23 ROIs) |
+| `dummy_gene_expression.csv` (in this folder) | Dummy file only: placeholder names, no real values |
