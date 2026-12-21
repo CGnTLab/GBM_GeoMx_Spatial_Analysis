@@ -20,7 +20,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper DOI:** the link will be given after publication · **Data:** 🔒 gene expression locked, available on request (see [Data access](#data-access))
+**Paper DOI:** the link will be given after publication · **Data:** 🔒 not in this repository, available on request (see [Data access](#data-access))
 
 ---
 
@@ -63,7 +63,7 @@ flowchart LR
 ├── R/                     shared functions (QC, differential expression, deconvolution, ligand-receptor)
 ├── analysis/              analysis steps 01-08, run in order
 ├── resources/             BulkSignalR reference files (used offline)
-├── processed_data/        gene expression, password protected
+├── processed_data/        🔒 data not included: how to request access
 ├── environment/           package installation script and the versions we used
 └── docs/data.md           input files and the tables each step writes
 ```
@@ -97,9 +97,9 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 **Paper DOI:** the link will be given after publication.
 
-🔒 **The data are locked.** The processed gene expression data are in one password-protected file, [`processed_data/GBM_GeoMx_gene_expression.7z`](processed_data/) (AES-256). It holds two matrices for the 23 ROIs that passed QC (5,925 genes each): QC-filtered counts and log2 Q3-normalised expression. The [data page](processed_data/README.md) describes both files and the samples.
+🔒 **The data are not in this repository.** This repository holds the analysis code only, because the data come from patient tissue. The processed gene expression data (two matrices for the 23 ROIs that passed QC, 5,925 genes each: QC-filtered counts and log2 Q3-normalised expression) are shared on request. The [data page](processed_data/README.md) describes both files and the samples.
 
-**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
+**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, the data access contact will send you the data. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 
 ## Packages
 

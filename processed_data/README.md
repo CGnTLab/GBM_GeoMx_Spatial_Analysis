@@ -4,7 +4,7 @@
 
 **Paper DOI:** the link will be given after publication.
 
-The processed gene expression data are in one locked file, [`GBM_GeoMx_gene_expression.7z`](GBM_GeoMx_gene_expression.7z) (1.6 MB, 2 data files, 7z with AES-256 encryption). The file names and values cannot be read without the password. This page describes both files so that you can see what is available before you request access.
+**This folder is intentionally empty.** The data come from patient tissue, so they are not stored in this repository. This page describes the processed gene expression data so that you can see what is available before you request access.
 
 - [How to request access](#how-to-request-access)
 - [Samples](#samples)
@@ -17,10 +17,9 @@ We are happy to share the data for academic research.
 1. Email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with the subject "GBM GeoMx data request".
 2. In the email, please give your name, position and institution, and a short description of how you plan to use the data.
 3. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. We may ask for a copy of your ethics approval.
-4. Once the request is approved, we will send you the password by email.
-5. Open the archive with `7z x GBM_GeoMx_gene_expression.7z` (7-Zip on Windows, `p7zip` on Linux and macOS) and enter the password.
+4. Once the request is approved, the data access contact will send you the data.
 
-When you use the data, please do not share them or the password with others, and please cite the paper (the DOI link will be given after publication). The raw GeoMx data (DCC files) can also be requested from the data access contact.
+When you use the data, please do not share them with others, and please cite the paper (the DOI link will be given after publication). The raw GeoMx data (DCC files) can also be requested from the data access contact.
 
 ## Samples
 
