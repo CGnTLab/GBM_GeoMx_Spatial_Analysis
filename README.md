@@ -4,6 +4,7 @@
 [![BulkSignalR](https://img.shields.io/badge/BulkSignalR-R%204.6.1-276DC3?logo=r&logoColor=white)](https://bioconductor.org/packages/BulkSignalR/)
 [![Platform](https://img.shields.io/badge/platform-GeoMx%20DSP%20WTA-0A7E8C)](https://nanostring.com/products/geomx-digital-spatial-profiler/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Data: on request](https://img.shields.io/badge/data-locked%20%C2%B7%20on%20request-lightgrey)](#data-access)
 
 **Authors:** Samiksha Kukal<sup>1</sup>, Bhanu Teja Korra<sup>2</sup>, Upasana Ray<sup>1</sup>, Himanshu Shekhar<sup>1</sup>, Tarushi Goyal<sup>1</sup>, Masood Nadeem<sup>1</sup>, Anjali Bhat<sup>1</sup>, Manju Moorthy<sup>3</sup>, Gopalakrishna Ramaswamy<sup>3</sup>, Subashani Singh<sup>2</sup>, Kshitij Agarwal<sup>4</sup>, Rahul Kumar<sup>2</sup>, Manoj Phalak<sup>4</sup>, Saran Kumar<sup>1,5,\*</sup>
 
@@ -19,7 +20,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper:** reference will be added on publication · **Data:** ROI expression data and processed results in [`processed_data/`](processed_data/) (password protected; password from the lead contact on request)
+**Paper:** reference will be added on publication · **Data:** 🔒 locked, available on request (see [Data access](#data-access))
 
 ---
 
@@ -30,6 +31,7 @@ In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrop
 - [Repository layout](#repository-layout)
 - [Analysis steps](#analysis-steps)
 - [Comparisons](#comparisons)
+- [Data access](#data-access)
 - [Packages](#packages)
 - [Labs](#labs)
 - [Citation](#citation)
@@ -88,6 +90,19 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 | Recurrent vs primary | all 23 | rGBM (12) | pGBM (11) |
 | GLUT1+ vs GLUT1− niche in primary tumours | 11 pGBM | GLUT1+ (6) | GLUT1− (5) |
 | GLUT1+ vs GLUT1− niche in recurrent tumours | 12 rGBM | GLUT1+ (6) | GLUT1− (6) |
+
+## Data access
+
+🔒 The study data in this repository are locked. [`processed_data/GBM_GeoMx_data.7z`](processed_data/) is password protected (7z, AES-256) and contains:
+
+| Folder | Contents |
+|---|---|
+| `roi_expression_data/` | Gene expression per ROI: raw counts (24 ROIs), Q3-normalised and log2 Q3-normalised expression (23 ROIs that passed QC), and the ROI annotation |
+| `processed_results/` | Outputs of steps 01-08 for the three comparisons: QC, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs |
+
+We are happy to share the data for academic research. To request access, please email the lead contact, Saran Kumar (ksaran@iitd.ac.in), with your name, institution and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password.
+
+The raw GeoMx DCC files are not in this repository. They can also be requested from the lead contact.
 
 ## Packages
 
