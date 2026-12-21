@@ -42,4 +42,3 @@ Columns are GeoMx ROI IDs (for example `DSP-1001660038140-A-C06`). The files con
 |---|---|
 | `filtered_counts.xlsx` | Gene counts after ROI and gene QC (genes x 23 ROIs) |
 | `log2_q3_expression.xlsx` | log2 Q3-normalised expression, used in the analysis (genes x 23 ROIs) |
-| `dummy_gene_expression.csv` (in this folder) | Dummy file only: placeholder names, no real values |
