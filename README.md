@@ -20,7 +20,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper DOI:** the link will be given after publication · **Data:** 🔒 not in this repository, available on request (see [Data access](#data-access))
+**Paper DOI:** the link will be given after publication · **Data:** 🔒 available on request (see [Data access](#data-access))
 
 ---
 
@@ -97,7 +97,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 **Paper DOI:** the link will be given after publication.
 
-🔒 **The data are not in this repository.** This repository holds the analysis code only, because the data come from patient tissue. The processed gene expression data (QC-filtered counts and log2 Q3-normalised expression for the 23 ROIs that passed QC) are shared on request. `processed_data/` holds only a dummy file, [`dummy_gene_expression.csv`](processed_data/dummy_gene_expression.csv), with no real values.
+🔒 **The data are available on request.** Because the data come from patient tissue, the processed gene expression data (QC-filtered counts and log2 Q3-normalised expression for the 23 ROIs that passed QC) are shared by the data access contact. [`processed_data/dummy_gene_expression.csv`](processed_data/dummy_gene_expression.csv) shows the file layout with placeholder values.
 
 **How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, the data access contact will send you the data. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 

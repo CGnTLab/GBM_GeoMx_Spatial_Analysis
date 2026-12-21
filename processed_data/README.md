@@ -4,7 +4,7 @@
 
 **Paper DOI:** the link will be given after publication.
 
-**The real data are not in this repository.** The data come from patient tissue, so this folder holds only a dummy file, [`dummy_gene_expression.csv`](dummy_gene_expression.csv), with placeholder gene and ROI names and no real values.
+**The data are available on request.** Because the data come from patient tissue, they are shared by the data access contact. [`dummy_gene_expression.csv`](dummy_gene_expression.csv) in this folder shows the file layout with placeholder gene and ROI names and values.
 
 - [How to request access](#how-to-request-access)
 - [Samples](#samples)
