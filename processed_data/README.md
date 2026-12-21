@@ -4,7 +4,7 @@
 
 **Paper DOI:** the link will be given after publication.
 
-**The data are available on request.** Because the data come from patient tissue, they are shared by the data access contact. [`dummy_gene_expression.csv`](dummy_gene_expression.csv) in this folder shows the file layout with placeholder gene and ROI names and values.
+**The data are available on request.** Because the data come from patient tissue, they are shared by the data access contact.
 
 - [How to request access](#how-to-request-access)
 - [Samples](#samples)
