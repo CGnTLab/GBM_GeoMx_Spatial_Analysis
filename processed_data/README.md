@@ -10,13 +10,13 @@ The processed results are in one locked file, [`GBM_GeoMx_processed_results.7z`]
 
 We are happy to share the data for academic research.
 
-1. Email the lead contact, Saran Kumar (ksaran@iitd.ac.in), with the subject "GBM GeoMx data request".
+1. Email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with the subject "GBM GeoMx data request".
 2. In the email, please give your name, position and institution, a short description of how you plan to use the data, and the files or folders you need (or "all").
 3. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. We may ask for a copy of your ethics approval.
 4. Once the request is approved, we will send you the password by email.
 5. Open the archive with `7z x GBM_GeoMx_processed_results.7z` (7-Zip on Windows, `p7zip` on Linux and macOS) and enter the password.
 
-When you use the data, please do not share them or the password with others, and please cite the paper (reference to be added on publication). The raw GeoMx data (DCC files and ROI expression matrices) are not in the archive and can also be requested from the lead contact.
+When you use the data, please do not share them or the password with others, and please cite the paper (reference to be added on publication). The raw GeoMx data (DCC files and ROI expression matrices) are not in the archive and can also be requested from the data access contact.
 
 ## Samples
 

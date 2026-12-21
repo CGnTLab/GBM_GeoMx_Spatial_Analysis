@@ -95,7 +95,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 🔒 **The data are locked.** The processed results are in one password-protected file, [`processed_data/GBM_GeoMx_processed_results.7z`](processed_data/) (AES-256). It holds the outputs of steps 01-08 for C1-C3: QC-filtered counts and normalised expression, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs. The [data page](processed_data/README.md) lists every file in it, with its rows, columns and contents.
 
-**How to get access.** We are happy to share the data for academic research. Please email the lead contact, Saran Kumar (ksaran@iitd.ac.in), with your name, institution, a short note on how you plan to use the data and the files you need. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
+**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, a short note on how you plan to use the data and the files you need. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 
 ## Packages
 
