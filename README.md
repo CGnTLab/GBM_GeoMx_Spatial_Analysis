@@ -93,16 +93,14 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 ## Data access
 
-🔒 The study data in this repository are locked. [`processed_data/GBM_GeoMx_data.7z`](processed_data/) is password protected (7z, AES-256) and contains:
+🔒 **The data are locked.** All study data are in one password-protected file, [`processed_data/GBM_GeoMx_data.7z`](processed_data/) (AES-256). The [data page](processed_data/README.md) lists every file in it, with its size, rows and columns.
 
 | Folder | Contents |
 |---|---|
-| `roi_expression_data/` | Gene expression per ROI: raw counts (24 ROIs), Q3-normalised and log2 Q3-normalised expression (23 ROIs that passed QC), and the ROI annotation |
-| `processed_results/` | Outputs of steps 01-08 for the three comparisons: QC, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs |
+| `roi_expression_data/` | Gene expression per ROI: raw counts (18,677 genes x 24 ROIs), Q3-normalised and log2 Q3-normalised expression (10,236 genes x 23 ROIs), and the ROI annotation |
+| `processed_results/` | Outputs of steps 01-08 for C1-C3: QC-filtered counts, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs |
 
-We are happy to share the data for academic research. To request access, please email the lead contact, Saran Kumar (ksaran@iitd.ac.in), with your name, institution and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password.
-
-The raw GeoMx DCC files are not in this repository. They can also be requested from the lead contact.
+**How to get access.** We are happy to share the data for academic research. Please email the lead contact, Saran Kumar (ksaran@iitd.ac.in), with your name, institution, a short note on how you plan to use the data and the files you need. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 
 ## Packages
 
