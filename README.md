@@ -20,7 +20,7 @@ Primary tumours were dominated by neural progenitor-like, proliferative and oxid
 Recurrent tumours showed myeloid and stromal expansion with interferon, NF-κB and JAK-STAT activation, and S100A9-TLR4 among the inferred myeloid-tumour interactions.
 In primary tumours, GLUT1-high hypoxic regions carried a lipid-associated macrophage-like program (APOC1, SPP1, TREM2, C1Q).
 
-**Paper:** reference will be added on publication · **Data:** 🔒 processed results locked, available on request (see [Data access](#data-access))
+**Paper DOI:** the link will be given after publication · **Data:** 🔒 gene expression locked, available on request (see [Data access](#data-access))
 
 ---
 
@@ -63,7 +63,7 @@ flowchart LR
 ├── R/                     shared functions (QC, differential expression, deconvolution, ligand-receptor)
 ├── analysis/              analysis steps 01-08, run in order
 ├── resources/             BulkSignalR reference files (used offline)
-├── processed_data/        processed results, password protected
+├── processed_data/        gene expression, password protected
 ├── environment/           package installation script and the versions we used
 └── docs/data.md           input files and the tables each step writes
 ```
@@ -93,9 +93,13 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 ## Data access
 
-🔒 **The data are locked.** The processed results are in one password-protected file, [`processed_data/GBM_GeoMx_processed_results.7z`](processed_data/) (AES-256). It holds the outputs of steps 01-08 for C1-C3: QC-filtered counts and normalised expression, differential expression, GSEA, cell-type deconvolution, PROGENy scores and ligand-receptor pairs. The [data page](processed_data/README.md) lists every file in it, with its rows, columns and contents.
+**Paper:** Spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients reveals myeloid-inflammatory remodeling and a hypoxic lipid-associated macrophage niche
 
-**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, a short note on how you plan to use the data and the files you need. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
+**Paper DOI:** the link will be given after publication.
+
+🔒 **The data are locked.** The processed gene expression data are in one password-protected file, [`processed_data/GBM_GeoMx_gene_expression.7z`](processed_data/) (AES-256). It holds two matrices for the 23 ROIs that passed QC (5,925 genes each): QC-filtered counts and log2 Q3-normalised expression. The [data page](processed_data/README.md) describes both files and the samples.
+
+**How to get access.** We are happy to share the data for academic research. Please email the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), with your name, institution, and a short note on how you plan to use the data. Because the data come from patient tissue, access is given subject to institutional ethics approval and a data use agreement. Once the request is approved, we will send you the password. The steps are on the [data page](processed_data/README.md#how-to-request-access).
 
 ## Packages
 
@@ -123,7 +127,10 @@ Steps 1-7 use R 4.3.3. Step 8 uses R 4.6.1, because BulkSignalR 1.5.0 needs R �
 
 ## Citation
 
-If you use this code, please cite the paper (reference to be added on publication).
+If you use this code or the data, please cite the paper:
+
+> Spatial transcriptomics of matched primary and recurrent glioblastoma from Indian patients reveals myeloid-inflammatory remodeling and a hypoxic lipid-associated macrophage niche.
+> DOI: the link will be given after publication.
 
 ## License
 

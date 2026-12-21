@@ -1,6 +1,6 @@
 # Data
 
-Raw patient data are not in this repository. The GeoMx DCC files and the ROI annotation are available from the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), upon reasonable request, subject to institutional ethics approval. The results listed under [Results](#results) are in `processed_data/GBM_GeoMx_processed_results.7z`, encrypted; the data access contact shares the password on the same terms.
+Raw patient data are not in this repository. The GeoMx DCC files and the ROI annotation are available from the data access contact, Subashani Singh (bt23resch11018@iith.ac.in), upon reasonable request, subject to institutional ethics approval. The processed gene expression matrices (`qc/filtered_counts.xlsx` and `qc/log2_q3_expression.xlsx` under [Results](#results)) are in `processed_data/GBM_GeoMx_gene_expression.7z`, encrypted; the data access contact shares the password on the same terms.
 
 ## Input files
 
