@@ -93,7 +93,7 @@ Steps 3-7 compare every score between the two groups of each comparison with a t
 
 ## Data access
 
-🔒 **The data are locked.** All study data are in one password-protected file, [`processed_data/GBM_GeoMx_data.7z`](processed_data/) (AES-256). The [data page](processed_data/README.md) lists every file in it, with its size, rows and columns.
+🔒 **The data are locked.** All study data are in one password-protected file, [`processed_data/GBM_GeoMx_data.7z`](processed_data/) (AES-256). The [data page](processed_data/README.md) lists every file in it, with its rows, columns and contents.
 
 | Folder | Contents |
 |---|---|
