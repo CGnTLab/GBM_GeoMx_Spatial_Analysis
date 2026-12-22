@@ -58,8 +58,6 @@ flowchart LR
 ## Repository layout
 
 ```
-├── config/
-│   └── study.yml          data files, annotation columns, comparisons, QC and analysis settings
 ├── R/                     shared functions (QC, differential expression, deconvolution, ligand-receptor)
 ├── analysis/              analysis steps 01-08, run in order
 ├── resources/             BulkSignalR reference files (used offline)

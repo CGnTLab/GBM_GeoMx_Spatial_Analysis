@@ -4,7 +4,7 @@ The GeoMx DCC files and the ROI annotation are available from the data access co
 
 ## Input files
 
-Paths are relative to `data_dir` in `config/study.yml` (default `data/`) and can be changed under `inputs:`.
+Paths are relative to the `data/` folder.
 
 ```
 data/
