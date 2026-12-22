@@ -23,22 +23,13 @@ When you use the data, please do not share them with others, and please cite the
 
 ## Samples
 
-GeoMx DSP Human Whole Transcriptome Atlas, 24 ROIs from two patients (Pt1, Pt2), each with a primary (pGBM) and a recurrent (rGBM) tumour. 23 ROIs passed QC. Each tissue core has ROIs from both niches: GLUT1+ and GLUT1−.
+GeoMx DSP Human Whole Transcriptome Atlas data from two patients, each with a primary (pGBM) and a recurrent (rGBM) tumour. Each tumour has ROIs from two niches: GLUT1+ and GLUT1−.
 
-| Core | Patient | Tumour | GLUT1+ ROIs | GLUT1− ROIs |
-|---|---|---|---|---|
-| 3 | Pt1 | Primary | 4 | 3 (+1 removed in QC) |
-| 4 | Pt1 | Recurrent | 3 | 3 |
-| 4_2 | Pt1 | Recurrent | 1 | 1 |
-| 5 | Pt2 | Primary | 2 | 2 |
-| 6 | Pt2 | Recurrent | 2 | 2 |
-| **Total (after QC)** | | | **12** | **11** |
-
-Columns are GeoMx ROI IDs (for example `DSP-1001660038140-A-C06`). The files contain no patient names or other identifiers.
+Columns are GeoMx ROI IDs. The files contain no patient names or other identifiers.
 
 ## Files
 
 | File | Contents |
 |---|---|
-| `filtered_counts.xlsx` | Gene counts after ROI and gene QC (genes x 23 ROIs) |
-| `log2_q3_expression.xlsx` | log2 Q3-normalised expression, used in the analysis (genes x 23 ROIs) |
+| `filtered_counts.xlsx` | Gene counts after QC |
+| `log2_q3_expression.xlsx` | log2 Q3-normalised expression, used in the analysis |
