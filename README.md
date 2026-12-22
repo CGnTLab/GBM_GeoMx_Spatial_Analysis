@@ -63,7 +63,7 @@ flowchart LR
 ├── R/                     shared functions (QC, differential expression, deconvolution, ligand-receptor)
 ├── analysis/              analysis steps 01-08, run in order
 ├── resources/             BulkSignalR reference files (used offline)
-├── processed_data/        🔒 data not included: how to request access
+├── processed_data/        🔒 dummy data (real data on request)
 ├── environment/           package installation script and the versions we used
 └── docs/data.md           input files and the tables each step writes
 ```
